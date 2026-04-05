@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e94560;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="note" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0f0f0;stop-opacity:0.9" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="url(#bg)" />
+
+  <!-- Subtle inner glow ring -->
+  <circle cx="32" cy="32" r="28" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" />
+
+  <!-- Music note (eighth note) -->
+  <!-- Note head -->
+  <ellipse cx="22" cy="44" rx="7" ry="5.5" fill="url(#note)" transform="rotate(-15 22 44)" />
+  <!-- Note stem -->
+  <rect x="28.2" y="18" width="3.2" height="27" rx="1.6" fill="url(#note)" />
+  <!-- Note flag / beam top -->
+  <path d="M31.4 18 Q46 22 42 34 Q38 28 31.4 26 Z" fill="url(#note)" />
+</svg>
